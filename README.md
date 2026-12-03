@@ -6,7 +6,7 @@ Personal portfolio website built with Next.js and TypeScript.
 
 About
 
-This portfolio showcases my projects, technical skills and educational background as a graduating ICT Engineer. The website highlights my work in accessibility-focused software development, data analytics, mobile applications and full-stack development.
+This portfolio showcases my projects, technical skills and educational background as a recently graduated ICT Engineer. The website highlights my work in accessibility-focused software development, data analytics, mobile applications and full-stack development.
 
 Technologies
 
@@ -51,7 +51,7 @@ PostgreSQL
 JavaScript
 About Me
 
-I am a graduating ICT Engineer with interests in software development, accessibility, cloud technologies and data analytics.
+I am a recently graduated ICT Engineer with interests in software development, accessibility, cloud technologies and data analytics.
 
 In addition to my technical background, I bring over 10 years of customer service experience, which has strengthened my communication skills, problem-solving abilities and understanding of user needs.
 

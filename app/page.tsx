@@ -96,7 +96,7 @@ export default function Home() {
               className="relative aspect-square rounded-full border border-white/10 object-cover shadow-[0_30px_100px_rgba(236,72,153,0.18)]"
             />
             <div className="absolute -bottom-5 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full border border-pink-500/30 bg-zinc-950/90 px-4 py-2 text-xs text-pink-200 backdrop-blur-md">
-              Open to graduate opportunities
+              Open to job opportunities
             </div>
           </Reveal>
         </div>
@@ -119,14 +119,14 @@ export default function Home() {
 
         <div className="rounded-3xl border border-white/[0.08] bg-white/[0.035] p-8 shadow-[0_30px_80px_rgba(0,0,0,0.22)] backdrop-blur-sm transition-all duration-500 hover:border-pink-500/30 hover:-translate-y-1 hover:shadow-[0_20px_80px_rgba(236,72,153,0.10)] md:p-10">
           <p className="max-w-3xl text-lg leading-8 text-zinc-300">
-            I am a graduating ICT Engineer with interests in software development, accessibility and data analytics. During my studies, I have worked with modern web technologies, mobile applications, databases and cloud platforms while developing practical, user-centred solutions.
+            I am a recently graduated ICT Engineer with interests in software development, accessibility, data analytics and business intelligence. My degree studies gave me practical experience in modern web technologies, mobile applications, databases and cloud platforms, and enabled me to create user-centred solutions.
           </p>
 
           <div className="mt-8 grid gap-4 md:grid-cols-3">
             {[
               "Bachelor’s Thesis: Accessible Customer Service Chatbot Development",
               "10+ years of customer service experience",
-              "Experience with web, mobile, cloud and data projects",
+              "Skills spanning software, data and cloud technologies",
             ].map((highlight) => (
               <div
                 key={highlight}
@@ -590,7 +590,7 @@ export default function Home() {
           <article className="rounded-3xl border border-white/[0.08] bg-white/[0.035] p-8 transition-all duration-500 hover:border-pink-500/30 hover:-translate-y-1 hover:shadow-[0_20px_80px_rgba(236,72,153,0.10)]">
             <div className="mb-6 flex flex-wrap items-start justify-between gap-4">
               <div>
-                <p className="mb-2 text-sm uppercase tracking-[0.16em] text-pink-300">December 2026 · Graduation</p>
+                <p className="mb-2 text-sm uppercase tracking-[0.16em] text-pink-300">December 2026 · Graduated</p>
                 <h3 className="text-2xl font-bold">Bachelor of Engineering</h3>
                 <p className="mt-2 text-zinc-300">Information and Communication Technology</p>
               </div>
