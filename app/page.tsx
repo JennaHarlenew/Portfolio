@@ -49,6 +49,7 @@ export default function Home() {
           <div className="flex items-center gap-5 text-xs uppercase tracking-[0.16em] text-zinc-400">
             <a className="transition hover:text-pink-300" href="#about">About</a>
             <a className="transition hover:text-pink-300" href="#projects">Work</a>
+            <a className="transition hover:text-pink-300" href="#experience">Experience</a>
             <a className="transition hover:text-pink-300" href="#education">Education</a>
             <a className="rounded-full border border-pink-500/30 px-4 py-2 text-pink-200 transition hover:border-pink-400 hover:bg-pink-500/10" href="#contact">Contact</a>
           </div>
@@ -576,12 +577,104 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Work Experience */}
+      <section
+        id="experience"
+        className="reveal max-w-5xl mx-auto px-6 py-24"
+      >
+        <p className="mb-3 text-xs font-medium uppercase tracking-[0.22em] text-pink-300">03 / Work Experience</p>
+        <h2 className="mb-8 text-5xl font-bold tracking-tight">
+          Experience
+        </h2>
+
+        <div className="grid gap-6">
+          <article className="rounded-3xl border border-white/[0.08] bg-white/[0.035] p-8 transition-all duration-500 hover:border-pink-500/30 hover:-translate-y-1 hover:shadow-[0_20px_80px_rgba(236,72,153,0.10)]">
+            <div className="mb-6 flex flex-wrap items-start justify-between gap-4">
+              <div>
+                <p className="mb-2 text-sm uppercase tracking-[0.16em] text-pink-300">May 2022 – Present</p>
+                <h3 className="text-2xl font-bold">Pihlajalinna</h3>
+              </div>
+              <p className="rounded-full border border-pink-500/20 px-4 py-2 text-sm text-pink-200">Customer service &amp; digital operations</p>
+            </div>
+
+            <div className="grid gap-6 md:grid-cols-2">
+              <div>
+                <h4 className="mb-3 text-lg font-semibold text-pink-300">Customer Advisor</h4>
+                <ul className="space-y-2 text-zinc-300">
+                  <li>• Providing customer support across digital systems and service channels</li>
+                  <li>• Scheduling appointments and updating patient information</li>
+                  <li>• Resolving requests clearly, accurately and with empathy</li>
+                </ul>
+              </div>
+              <div>
+                <h4 className="mb-3 text-lg font-semibold text-pink-300">Sales Specialist</h4>
+                <p className="mb-3 text-sm text-zinc-400">September 2018 – May 2022</p>
+                <ul className="space-y-2 text-zinc-300">
+                  <li>• Advising customers and matching services to individual needs</li>
+                  <li>• Managing customer records and sales-related administration</li>
+                  <li>• Building product knowledge and delivering a consistent customer experience</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article className="rounded-3xl border border-white/[0.08] bg-white/[0.035] p-8 transition-all duration-500 hover:border-pink-500/30 hover:-translate-y-1 hover:shadow-[0_20px_80px_rgba(236,72,153,0.10)]">
+            <div className="mb-6 flex flex-wrap items-start justify-between gap-4">
+              <div>
+                <p className="mb-2 text-sm uppercase tracking-[0.16em] text-pink-300">September 2017 – May 2024</p>
+                <h3 className="text-2xl font-bold">Sales Assistant</h3>
+              </div>
+              <p className="rounded-full border border-pink-500/20 px-4 py-2 text-sm text-pink-200">Fiskars Finland Oy Ab</p>
+            </div>
+
+            <div className="grid gap-6 md:grid-cols-2">
+              <ul className="space-y-2 text-zinc-300">
+                <li>• Providing customer service and resolving inquiries in a fast-paced retail environment</li>
+                <li>• Maintaining accurate inventory records and supporting stock management</li>
+                <li>• Using point-of-sale and digital retail systems for transactions and customer service</li>
+              </ul>
+              <ul className="space-y-2 text-zinc-300">
+                <li>• Collaborating with team members to maintain efficient store operations and achieve targets</li>
+                <li>• Developing communication, problem-solving and multitasking skills</li>
+                <li>• Building extensive insight into customer needs, consumer behaviour and product expectations</li>
+              </ul>
+            </div>
+          </article>
+
+          <article className="rounded-3xl border border-white/[0.08] bg-white/[0.035] p-8 transition-all duration-500 hover:border-pink-500/30 hover:-translate-y-1 hover:shadow-[0_20px_80px_rgba(236,72,153,0.10)]">
+            <div className="mb-6 flex flex-wrap items-start justify-between gap-4">
+              <div>
+                <p className="mb-2 text-sm uppercase tracking-[0.16em] text-pink-300">August 2016 – September 2017</p>
+                <h3 className="text-2xl font-bold">Sales Negotiator</h3>
+              </div>
+              <p className="rounded-full border border-pink-500/20 px-4 py-2 text-sm text-pink-200">DNA</p>
+            </div>
+            <p className="max-w-3xl text-zinc-300">
+              Developed customer-focused sales conversations by identifying individual needs, explaining products and services clearly, and adapting solutions for different customers. Strengthened communication, negotiation and problem-solving skills.
+            </p>
+          </article>
+
+          <article className="rounded-3xl border border-white/[0.08] bg-white/[0.035] p-8 transition-all duration-500 hover:border-pink-500/30 hover:-translate-y-1 hover:shadow-[0_20px_80px_rgba(236,72,153,0.10)]">
+            <div className="mb-6 flex flex-wrap items-start justify-between gap-4">
+              <div>
+                <p className="mb-2 text-sm uppercase tracking-[0.16em] text-pink-300">January 2016 – August 2016</p>
+                <h3 className="text-2xl font-bold">Sales &amp; Customer Acquisition</h3>
+              </div>
+              <p className="rounded-full border border-pink-500/20 px-4 py-2 text-sm text-pink-200">Lämpölux</p>
+            </div>
+            <p className="max-w-3xl text-zinc-300">
+              Acquired new customers and used consultative sales to understand needs and present suitable solutions.
+            </p>
+          </article>
+        </div>
+      </section>
+
       {/* Education */}
       <section
         id="education"
         className="reveal max-w-5xl mx-auto px-6 py-24"
       >
-        <p className="mb-3 text-xs font-medium uppercase tracking-[0.22em] text-pink-300">04 / Education</p>
+        <p className="mb-3 text-xs font-medium uppercase tracking-[0.22em] text-pink-300">05 / Education</p>
         <h2 className="mb-8 text-5xl font-bold tracking-tight">
           Education
         </h2>
@@ -648,7 +741,7 @@ export default function Home() {
         id="contact"
         className="reveal max-w-5xl mx-auto px-6 py-24"
       >
-        <p className="mb-3 text-xs font-medium uppercase tracking-[0.22em] text-pink-300">05 / Contact</p>
+        <p className="mb-3 text-xs font-medium uppercase tracking-[0.22em] text-pink-300">06 / Contact</p>
         <h2 className="mb-8 text-5xl font-bold tracking-tight">
           Let’s talk.
         </h2>
