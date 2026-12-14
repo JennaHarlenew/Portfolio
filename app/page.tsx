@@ -74,7 +74,7 @@ export default function Home() {
               Jenna <span className="block text-pink-400">Harle.</span>
             </h1>
             <p className="mt-8 max-w-2xl text-lg leading-8 text-zinc-300 md:text-xl">
-              Designing accessible digital experiences where technology, data and human needs meet.
+              From customer service to ICT engineering. Bringing together technology, business understanding and a passion for solving real-world problems.
             </p>
             <div className="mt-9 flex flex-wrap gap-4">
               <a href="#projects" className="group rounded-full bg-pink-500 px-6 py-3 font-medium text-white transition hover:bg-pink-400">
@@ -97,7 +97,7 @@ export default function Home() {
               className="relative aspect-square rounded-full border border-white/10 object-cover shadow-[0_30px_100px_rgba(236,72,153,0.18)]"
             />
             <div className="absolute -bottom-5 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full border border-pink-500/30 bg-zinc-950/90 px-4 py-2 text-xs text-pink-200 backdrop-blur-md">
-              Open to job opportunities
+              Open to new opportunities
             </div>
           </Reveal>
         </div>
@@ -119,15 +119,24 @@ export default function Home() {
         </h2>
 
         <div className="rounded-3xl border border-white/[0.08] bg-white/[0.035] p-8 shadow-[0_30px_80px_rgba(0,0,0,0.22)] backdrop-blur-sm transition-all duration-500 hover:border-pink-500/30 hover:-translate-y-1 hover:shadow-[0_20px_80px_rgba(236,72,153,0.10)] md:p-10">
-          <p className="max-w-3xl text-lg leading-8 text-zinc-300">
-            I am a recently graduated ICT Engineer with interests in software development, accessibility, data analytics and business intelligence. My degree studies gave me practical experience in modern web technologies, mobile applications, databases and cloud platforms, and enabled me to create user-centred solutions.
-          </p>
+          <div className="max-w-3xl space-y-5 text-lg leading-8 text-zinc-300">
+            <p>
+              I&apos;m an ICT Engineer with a background that combines technology and over 10 years of experience in customer service and sales.
+            </p>
+            <p>
+              After years of working with people and understanding their needs, I decided to explore the technical side of things. That decision led me to discover a genuine interest in software development, AI, accessibility and data analytics.
+            </p>
+            <p>
+              I enjoy learning new things, solving problems and finding ways to make technology more useful and accessible. My background gives me a different perspective: I understand not only the technology, but also the people who use it.
+            </p>
+          </div>
 
-          <div className="mt-8 grid gap-4 md:grid-cols-3">
+          <div className="mt-8 grid gap-4 md:grid-cols-2">
             {[
-              "Bachelor’s Thesis: Accessible Customer Service Chatbot Development",
-              "10+ years of customer service experience",
-              "Skills spanning software, data and cloud technologies",
+              "Bachelor’s Thesis: AI-Powered Accessible Customer Service Chatbot",
+              "Bachelor of Engineering in ICT | AI, Software Development & Accessibility",
+              "10+ years of experience in customer service and sales",
+              "Software Development | AI | Data Analytics & BI",
             ].map((highlight) => (
               <div
                 key={highlight}
