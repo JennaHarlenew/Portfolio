@@ -591,30 +591,23 @@ export default function Home() {
           <article className="rounded-3xl border border-white/[0.08] bg-white/[0.035] p-8 transition-all duration-500 hover:border-pink-500/30 hover:-translate-y-1 hover:shadow-[0_20px_80px_rgba(236,72,153,0.10)]">
             <div className="mb-6 flex flex-wrap items-start justify-between gap-4">
               <div>
-                <p className="mb-2 text-sm uppercase tracking-[0.16em] text-pink-300">May 2022 – Present</p>
-                <h3 className="text-2xl font-bold">Pihlajalinna</h3>
+                <p className="mb-2 text-sm uppercase tracking-[0.16em] text-pink-300">May 2024 – Present</p>
+                <h3 className="text-2xl font-bold">Customer Advisor</h3>
               </div>
-              <p className="rounded-full border border-pink-500/20 px-4 py-2 text-sm text-pink-200">Customer service &amp; digital operations</p>
+              <p className="rounded-full border border-pink-500/20 px-4 py-2 text-sm text-pink-200">Pihlajalinna</p>
             </div>
 
             <div className="grid gap-6 md:grid-cols-2">
-              <div>
-                <h4 className="mb-3 text-lg font-semibold text-pink-300">Customer Advisor</h4>
-                <ul className="space-y-2 text-zinc-300">
-                  <li>• Providing customer support across digital systems and service channels</li>
-                  <li>• Scheduling appointments and updating patient information</li>
-                  <li>• Resolving requests clearly, accurately and with empathy</li>
-                </ul>
-              </div>
-              <div>
-                <h4 className="mb-3 text-lg font-semibold text-pink-300">Sales Specialist</h4>
-                <p className="mb-3 text-sm text-zinc-400">September 2018 – May 2022</p>
-                <ul className="space-y-2 text-zinc-300">
-                  <li>• Advising customers and matching services to individual needs</li>
-                  <li>• Managing customer records and sales-related administration</li>
-                  <li>• Building product knowledge and delivering a consistent customer experience</li>
-                </ul>
-              </div>
+              <ul className="space-y-2 text-zinc-300">
+                <li>• Managing appointment scheduling and updating booking information in digital systems</li>
+                <li>• Working with digital scheduling, electronic patient records and Microsoft 365</li>
+                <li>• Handling approximately 70–100 customer interactions daily while maintaining strong service quality and satisfaction</li>
+              </ul>
+              <ul className="space-y-2 text-zinc-300">
+                <li>• Recording and maintaining accurate customer information in compliance with data security and privacy requirements</li>
+                <li>• Ensuring smooth and timely communication between customers and healthcare professionals</li>
+                <li>• Working in a fast-paced environment where accuracy, confidentiality and customer focus are essential</li>
+              </ul>
             </div>
           </article>
 
