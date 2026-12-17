@@ -133,17 +133,30 @@ export default function Home() {
 
           <div className="mt-8 grid gap-4 md:grid-cols-2">
             {[
-              "Bachelor’s Thesis: AI-Powered Accessible Customer Service Chatbot",
-              "Bachelor of Engineering in ICT | AI, Software Development & Accessibility",
-              "10+ years of experience in customer service and sales",
-              "Software Development | AI | Data Analytics & BI",
-            ].map((highlight) => (
+              {
+                title: "Bachelor’s Thesis",
+                description: "AI-Powered Accessible Customer Service Chatbot",
+              },
+              {
+                title: "Bachelor of Engineering",
+                description: "Information and Communication Technology",
+              },
+              {
+                title: "10+ Years of Experience",
+                description: "Customer Service & Sales",
+              },
+              {
+                title: "Technical Expertise",
+                description: "AI, Software Development & Data Analytics",
+              },
+            ].map(({ title, description }) => (
               <div
-                key={highlight}
+                key={title}
                 className="rounded-2xl border border-pink-500/20 bg-pink-500/[0.05] px-5 py-5 text-sm leading-6 text-zinc-200"
               >
                 <span className="mr-2 text-pink-400" aria-hidden="true">✓</span>
-                {highlight}
+                <span className="font-semibold text-white">{title}</span>
+                <span className="block pl-6 pt-1 text-zinc-300">{description}</span>
               </div>
             ))}
           </div>
