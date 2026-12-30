@@ -614,15 +614,15 @@ export default function Home() {
             <div className="mb-6 flex flex-wrap items-start justify-between gap-4">
               <div>
                 <p className="mb-2 text-sm uppercase tracking-[0.16em] text-pink-300">May 2024 – Present</p>
-                <h3 className="text-2xl font-bold">Customer Advisor</h3>
+                <h3 className="text-2xl font-bold">Call Center Customer Advisor</h3>
               </div>
               <p className="rounded-full border border-pink-500/20 px-4 py-2 text-sm text-pink-200">Pihlajalinna</p>
             </div>
 
             <div className="grid gap-6 md:grid-cols-2">
               <ul className="space-y-2 text-zinc-300">
+                <li>• Working in a call center environment and assisting customers through multiple channels, including phone and digital customer service channels</li>
                 <li>• Managing appointment scheduling and updating booking information in digital systems</li>
-                <li>• Working with digital scheduling, electronic patient records and Microsoft 365</li>
                 <li>• Handling approximately 70–100 customer interactions daily while maintaining strong service quality and satisfaction</li>
               </ul>
               <ul className="space-y-2 text-zinc-300">
